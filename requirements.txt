@@ -1,0 +1,2 @@
+# Law Enlighter / CadePro — current bones require nothing external
+# Future: add openai, anthropic, or local llm bindings as needed
